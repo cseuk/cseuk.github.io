@@ -3,6 +3,7 @@ title: "changyoonseuk"
 theme: "PaperMod"
 languageCode: "en"
 enableRobotsTXT: true
+copyright: "© 2026 Changyoon Seuk"
 
 params:
   env: production
@@ -10,14 +11,13 @@ params:
   description: "Mathematics"
   defaultTheme: light
   disableThemeToggle: true
-  copyright: "© 2026 Changyoon Seuk"
 
   profileMode:
     enabled: true
     title: "Chang Yoon Seuk"
-    subtitle: | 
+    subtitle: |
       B.A. Mathematics, Columbia University (May 2025).  
-      Research interests: complex geometry and its related areas. 
+      Research interests: complex geometry and its related areas.
     imageUrl: "/images/IMG_1952.jpg"
     imageWidth: 375
     imageHeight: 360
@@ -28,8 +28,8 @@ params:
         url: "/writings/"
       - name: Blog
         url: "/blog/"
-      #name: CV
-      #url: "/pdfs/CV.pdf"
+      # - name: CV
+      #   url: "/pdfs/CV.pdf"
       - name: Email
         url: "mailto:cs4056@columbia.edu"
 
